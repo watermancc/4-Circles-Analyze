@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4 Circles Analyze</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">4 Circles Analyze</p>
+          <h1>4 Circles Analyze</h1>
+          <p class="subtitle">
+            输入股票代码、时间范围与周期，结合四重周期遮罩观察股价走势。
+          </p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <form id="stock-form" class="controls">
+          <label>
+            <span>股票代码</span>
+            <input id="symbol" name="symbol" type="text" placeholder="例如 AAPL 或 MSFT" required />
+          </label>
+
+          <label>
+            <span>开始日期</span>
+            <input id="startDate" name="startDate" type="date" />
+          </label>
+
+          <label>
+            <span>截止日期</span>
+            <input id="endDate" name="endDate" type="date" />
+          </label>
+
+          <label>
+            <span>间隔</span>
+            <select id="interval" name="interval">
+              <option value="1d">日线</option>
+              <option value="1wk">周线</option>
+              <option value="1mo">月线</option>
+            </select>
+          </label>
+
+          <button type="submit">绘制走势</button>
+        </form>
+
+        <section class="save-panel">
+          <div class="section-heading compact-heading">
+            <div>
+              <p class="section-eyebrow">Saved Configs</p>
+              <h2>保存</h2>
+            </div>
+            <p class="section-note">保存当前股票、日期、间隔以及全部大周期/小周期设置，并支持后续载入覆盖更新。</p>
+          </div>
+          <div class="save-controls">
+            <label>
+              <span>已保存配置</span>
+              <select id="saved-configs-select">
+                <option value="">请选择已保存配置</option>
+              </select>
+            </label>
+            <div class="save-actions">
+              <button id="load-config-button" class="ghost-subtle" type="button">载入配置</button>
+              <button id="save-config-button" class="ghost-button" type="button">保存配置</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="overlay-panel">
+          <div class="section-heading">
+            <div>
+              <p class="section-eyebrow">Mask Layers</p>
+              <h2>周期遮罩</h2>
+            </div>
+            <p id="overlay-hint" class="section-note">先完成股票查询，再设置四类周期的覆盖范围和备注。</p>
+          </div>
+
+          <form id="overlay-form" class="overlay-form">
+            <fieldset id="overlay-fieldset" disabled>
+              <div id="overlay-groups" class="overlay-groups"></div>
+              <div class="overlay-toolbar">
+                <button id="add-group-button" class="ghost-button" type="button">添加大周期</button>
+                <span id="overlay-limit" class="toolbar-note">最多支持 5 套大周期。</span>
+              </div>
+            </fieldset>
+          </form>
+        </section>
+
+        <div class="meta">
+          <div>
+            <span class="meta-label">当前标的</span>
+            <strong id="meta-symbol">-</strong>
+          </div>
+          <div>
+            <span class="meta-label">数据点数</span>
+            <strong id="meta-count">0</strong>
+          </div>
+          <div>
+            <span class="meta-label">价格范围</span>
+            <strong id="meta-range">-</strong>
+          </div>
+        </div>
+
+        <p id="status" class="status">请输入查询条件后开始绘制。</p>
+
+        <div class="chart-card">
+          <canvas id="chart" width="1200" height="820"></canvas>
+          <div class="chart-controls">
+            <div class="scrollbar-wrap">
+              <span class="scrollbar-label">时间轴滚动</span>
+              <div id="chart-scrollbar" class="chart-scrollbar">
+                <div id="chart-scrollbar-thumb" class="chart-scrollbar-thumb"></div>
+              </div>
+            </div>
+            <button id="reset-view-button" class="ghost-subtle" type="button">重置视图</button>
+          </div>
+          <p class="chart-help">按住图表左右拖动可平移时间轴，滚轮可同时缩放横轴和纵轴。</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

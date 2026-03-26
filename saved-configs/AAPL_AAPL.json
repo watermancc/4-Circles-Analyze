@@ -1,0 +1,26 @@
+{
+  "id": "AAPL_AAPL",
+  "fileName": "AAPLAAPL.json",
+  "symbol": "AAPL",
+  "stockName": "AAPL",
+  "startDate": "2026-01-02",
+  "endDate": "2026-02-02",
+  "interval": "1wk",
+  "overlayState": [
+    {
+      "collapsed": false,
+      "nextType": "politics",
+      "items": [
+        {
+          "type": "politics",
+          "startDate": "2026-01-05",
+          "endDate": "2026-01-12",
+          "note": "测试备注",
+          "collapsed": false,
+          "extra": false
+        }
+      ]
+    }
+  ],
+  "savedAt": "2026-03-25T13:47:22.197Z"
+}

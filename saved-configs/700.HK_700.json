@@ -1,0 +1,116 @@
+{
+  "id": "700.HK_700",
+  "fileName": "700.HK_700.json",
+  "symbol": "700.HK",
+  "stockName": "700",
+  "startDate": "2017-01-01",
+  "endDate": "2026-03-25",
+  "interval": "1wk",
+  "overlayState": [
+    {
+      "id": 5,
+      "collapsed": true,
+      "nextType": "politics",
+      "items": [
+        {
+          "id": 14,
+          "type": "politics",
+          "startDate": "2020-11-03",
+          "endDate": "2021-05-31",
+          "note": "国进民退周期",
+          "collapsed": false,
+          "extra": false
+        },
+        {
+          "id": 15,
+          "type": "economy",
+          "startDate": "2022-01-31",
+          "endDate": "2023-03-31",
+          "note": "美联储加息",
+          "collapsed": false,
+          "extra": true
+        },
+        {
+          "id": 16,
+          "type": "industry",
+          "startDate": "2021-08-01",
+          "endDate": "2022-04-30",
+          "note": "游戏版号停发",
+          "collapsed": false,
+          "extra": true
+        },
+        {
+          "id": 17,
+          "type": "business",
+          "startDate": "2022-01-01",
+          "endDate": "2022-12-31",
+          "note": "腾讯降本增效",
+          "collapsed": false,
+          "extra": true
+        },
+        {
+          "id": 23,
+          "type": "politics",
+          "startDate": "2022-10-01",
+          "endDate": "2022-10-31",
+          "note": "拜登半导体禁运",
+          "collapsed": false,
+          "extra": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "collapsed": true,
+      "nextType": "economy",
+      "items": [
+        {
+          "id": 18,
+          "type": "politics",
+          "startDate": "2025-03-25",
+          "endDate": "2025-04-15",
+          "note": "关税胜利日",
+          "collapsed": false,
+          "extra": false
+        },
+        {
+          "id": 19,
+          "type": "economy",
+          "startDate": "2025-10-10",
+          "endDate": "2026-03-25",
+          "note": "TGA抽水+美联储暂停",
+          "collapsed": false,
+          "extra": false
+        },
+        {
+          "id": 20,
+          "type": "industry",
+          "startDate": "",
+          "endDate": "",
+          "note": "",
+          "collapsed": false,
+          "extra": false
+        },
+        {
+          "id": 21,
+          "type": "business",
+          "startDate": "2026-01-01",
+          "endDate": "2026-03-25",
+          "note": "经营杠杆中止",
+          "collapsed": false,
+          "extra": false
+        },
+        {
+          "id": 24,
+          "type": "politics",
+          "startDate": "2026-02-26",
+          "endDate": "2026-03-25",
+          "note": "伊朗问题",
+          "collapsed": false,
+          "extra": true
+        }
+      ]
+    }
+  ],
+  "savedAt": "2026-03-26T02:41:11.974Z"
+}

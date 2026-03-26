@@ -1,0 +1,9 @@
+{
+  "name": "stock-candlestick-tool",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small web tool for viewing stock candlestick charts.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
