@@ -31,3 +31,4 @@ npm start
 之所以没有直接使用 Google Finance，是因为它没有面向 Web 应用稳定公开的股票历史数据 API；Google Sheets 中的 `GOOGLEFINANCE` 函数也不能直接作为这个工具的后端接口。
 
 注意：当前默认会把不带后缀的股票代码按美股处理，例如 `AAPL` 会映射为 `AAPL.US`。如果你要查其他市场，需要传入带市场后缀的代码。
+# 4-Circles-Analyze
